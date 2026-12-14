@@ -1,16 +1,21 @@
-## Hi there 👋
+**Ilmi Margo Wicaksono**
 
-<!--
-**margo736/margo736** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | Python Developer
 
-Here are some ideas to get you started:
+Interested in data analysis, data science, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning Python and exploring ways to turn data into meaningful insights through practical projects.
+
+Focus
+
+- Data Analysis
+- Python Automation
+- Data Science
+
+Technologies
+
+Python · Pandas · NumPy · Selenium · Git
+
+---
+
+Learning, building, and improving.
